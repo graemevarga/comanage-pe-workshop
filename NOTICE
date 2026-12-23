@@ -14,7 +14,7 @@ License) and Mailpit (MIT) images. Upstream's NOTICE is reproduced below.
 
 The sample FileSource population in filesource/ (fictional people) is converted from
 the COmanage Registry v4 training materials by Shayna Atkinson
-(https://github.internet2.edu/satkinson/comanage-registry-training-ansible).
+(https://github.com/internet2-comanage/training-ansible).
 
 ------------------------------- Upstream NOTICE (COmanage Registry 5.2.0) ---------------------------
 

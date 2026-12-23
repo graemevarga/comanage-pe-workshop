@@ -8,12 +8,12 @@ repository's image. These steps produce the same `registry` container the worksh
 ## 1. Get the release
 
 ```bash
-curl -fsSL -o registry-5.2.0.tar.gz https://github.internet2.edu/COmanage/registry/archive/refs/tags/5.2.0.tar.gz
+curl -fsSL -o registry-5.2.0.tar.gz https://github.com/internet2-comanage/registry/archive/refs/tags/5.2.0.tar.gz
 tar -xzf registry-5.2.0.tar.gz
 cd registry-5.2.0
 ```
 
-Or `git clone https://github.internet2.edu/COmanage/registry.git && cd registry && git checkout 5.2.0`. On Windows, do
+Or `git clone https://github.com/internet2-comanage/registry.git && cd registry && git checkout 5.2.0`. On Windows, do
 this inside WSL: the container scripts break if Git converts them to CRLF line endings.
 
 ## 2. Build the images
